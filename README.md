@@ -21,3 +21,10 @@ All cases used in this educational project are fictional and synthetically creat
 
 ### Internship
 DocZelo Life Sciences Remote Internship Program
+---
+
+## Author & Acknowledgments
+- **Author**: Samin Mehvish Junedi, Pharm.D.
+- **Role**: Pharmacovigilance Intern, DocZelo Life Sciences
+- **Project**: Week 1 – Adverse Event Intake, Triage & Case Processing (`DZL_PV_01`)
+- **Data Disclaimer**: All case data (P001–P008) are synthetic educational scenarios prepared solely for training purposes.
